@@ -1,7 +1,7 @@
 title: "AIの記憶をGitHubリポ1つにまとめる話"
 summary: "ChatGPT・Claude・Claude Code・Geminiを使い分けていると、どのAIも自分のことを少しずつしか知りません。自分の状況をGitHubのプライベートリポジトリ1つ（Context Hub）にまとめ、どのAIも最初にそこを読む仕組みの設計と、そのまま使えるテンプレ一式・管理スクリプト・設定手順・運用ルールをまとめました。"
 topics: ["ai", "claude", "chatgpt", "github", "llm"]
-published: false
+published: true
 price: 500
 chapters:
   - 1-why-memory-scatters
