@@ -28,7 +28,7 @@
 
 | タイトル | 状態 | リンク |
 | --- | --- | --- |
-| AIの記憶をGitHubリポ1つにまとめる話 | 下書き | [books/ai-memory-context-hub](books/ai-memory-context-hub) |
+| AIの記憶をGitHubリポ1つにまとめる話 | 公開 | [books/ai-memory-context-hub](books/ai-memory-context-hub) |
 
 ## 公開フロー
 
