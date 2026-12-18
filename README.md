@@ -14,6 +14,7 @@
 ```
 .
 ├── articles/   # Zenn記事（Markdown）
+├── books/      # Zenn本（config.yaml とチャプターのMarkdown）
 └── README.md
 ```
 
@@ -22,6 +23,12 @@
 | タイトル | 状態 | リンク |
 | --- | --- | --- |
 | Web版廃止でAPIサーバー専用に。Next.js → Hono移行を決断した理由 | 下書き | [articles/hono-migration-tonpedia.md](articles/hono-migration-tonpedia.md) |
+
+## 本一覧
+
+| タイトル | 状態 | リンク |
+| --- | --- | --- |
+| AIの記憶をGitHubリポ1つにまとめる話 | 下書き | [books/ai-memory-context-hub](books/ai-memory-context-hub) |
 
 ## 公開フロー
 
