@@ -2,7 +2,7 @@
 title: "正月の30分でやる「AIの記憶の棚卸し」：ChatGPT・Claude・Geminiに説明し直すのをやめる"
 emoji: "🧹"
 type: "idea"
-topics: ["chatgpt", "claude", "gemini", "生成ai", "生産性"]
+topics: ["chatgpt", "claude", "gemini", "ai", "productivity"]
 published: true
 ---
 
